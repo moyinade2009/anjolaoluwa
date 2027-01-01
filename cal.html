@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Calculator</title>
+  <link rel="stylesheet" href="cal.css">
+</head>
+<body>
+  <main class="calc" aria-label="Calculator">
+    <a class="portfolio-back" href="CODE.HTML"><span aria-hidden="true">&#8592;</span> Back to portfolio</a>
+    <div class="screen">
+      <div class="expression" id="expression" aria-hidden="true"></div>
+      <output class="result" id="result" aria-live="polite">0</output>
+    </div>
+
+    <div class="keys">
+      <button class="key fn" data-action="clear" aria-label="All clear">AC</button>
+      <button class="key fn" data-action="back" aria-label="Backspace">⌫</button>
+      <button class="key fn" data-action="percent" aria-label="Percent">%</button>
+      <button class="key op" data-op="/" aria-label="Divide">÷</button>
+
+      <button class="key num" data-digit="7">7</button>
+      <button class="key num" data-digit="8">8</button>
+      <button class="key num" data-digit="9">9</button>
+      <button class="key op" data-op="*" aria-label="Multiply">×</button>
+
+      <button class="key num" data-digit="4">4</button>
+      <button class="key num" data-digit="5">5</button>
+      <button class="key num" data-digit="6">6</button>
+      <button class="key op" data-op="-" aria-label="Subtract">−</button>
+
+      <button class="key num" data-digit="1">1</button>
+      <button class="key num" data-digit="2">2</button>
+      <button class="key num" data-digit="3">3</button>
+      <button class="key op" data-op="+" aria-label="Add">+</button>
+
+      <button class="key fn" data-action="sign" aria-label="Toggle positive or negative">±</button>
+      <button class="key num" data-digit="0">0</button>
+      <button class="key num" data-action="dot" aria-label="Decimal point">.</button>
+      <button class="key eq" data-action="equals" aria-label="Equals">=</button>
+    </div>
+  </main>
+  <script src="../script.js"></script>
+</body>
+</html>

@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me</title>
+    <style>
+        :root {
+            --page: #090b1d;
+            --panel: #0d1024;
+            --grid: rgba(96, 117, 197, 0.14);
+            --text: #f7f7fb;
+            --muted: #aab0c2;
+            --accent: #5fa3ff;
+            --rule: rgba(157, 169, 206, 0.16);
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html,
+        body {
+            min-height: 100%;
+            margin: 0;
+        }
+
+        body {
+            overflow-x: hidden;
+            background-color: #0b0b14;
+            background-image: url("port bg.png");
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: cover;
+            color: var(--text);
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        .topbar {
+            min-height: 48px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin: 0;
+            padding: 0 16px;
+            background: #080a18;
+            border-bottom: 1px solid var(--rule);
+            font-size: 21px;
+            line-height: 1;
+            flex-wrap: wrap;
+        }
+
+        .topbar strong {
+            font-weight: 700;
+        }
+
+        .topbar .dash {
+            color: #aeb4c6;
+            font-weight: 400;
+        }
+
+        .topbar nav {
+            margin-left: auto;
+        }
+
+        .topbar nav ul {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 24px;
+            margin: 0;
+            padding: 0;
+            list-style: none;
+        }
+
+        .topbar nav a {
+            color: var(--muted);
+            font-size: 14px;
+            text-decoration: none;
+        }
+
+        .topbar nav a:hover,
+        .topbar nav a:focus-visible,
+        .topbar nav [aria-current="page"] {
+            color: var(--text);
+            text-decoration: underline;
+            text-underline-offset: 4px;
+        }
+
+        main {
+            width: 100%;
+            padding: 17px 31px 34px;
+        }
+
+        .eyebrow {
+            margin: 0 0 20px;
+            color: #75b3ff;
+            font-size: 14px;
+            font-weight: 700;
+            letter-spacing: 0.2px;
+        }
+
+        h1 {
+            margin: 0 0 12px;
+            font-size: 25px;
+            line-height: 1.25;
+            letter-spacing: -0.45px;
+        }
+
+        .intro {
+            max-width: 706px;
+        }
+
+        .intro p {
+            margin: 0;
+            padding: 10px 0 9px;
+            color: var(--muted);
+            font-size: 18px;
+            line-height: 1.42;
+        }
+
+        .intro p + p {
+            border-top: 1px solid var(--rule);
+        }
+
+        .details {
+            max-width: 706px;
+            margin-top: 27px;
+        }
+
+        .details h2 {
+            margin: 0 0 18px;
+            font-size: 20px;
+            line-height: 1.2;
+        }
+
+        .detail-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            column-gap: 0;
+            row-gap: 0;
+        }
+
+        .detail {
+            min-height: 65px;
+            border-top: 1px solid var(--rule);
+            padding: 10px 10px 8px;
+        }
+
+        .detail:nth-child(even) {
+            padding-left: 10px;
+        }
+
+        .detail-label {
+            display: block;
+            margin-bottom: 7px;
+            color: #78b1f2;
+            font-size: 12px;
+            line-height: 1;
+            text-transform: uppercase;
+        }
+
+        .detail-value {
+            display: block;
+            font-size: 14px;
+            font-weight: 700;
+            line-height: 1.25;
+        }
+
+        @media (max-width: 600px) {
+            .topbar {
+                padding: 12px 20px;
+                font-size: 18px;
+            }
+
+            .topbar nav {
+                width: 100%;
+                margin-left: 0;
+            }
+
+            .topbar nav ul {
+                gap: 20px;
+            }
+
+            main {
+                padding: 18px 20px 30px;
+            }
+
+            .detail-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .detail:nth-child(even) {
+                padding-left: 10px;
+            }
+
+            .intro p {
+                font-size: 16px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header class="topbar">
+        <strong>ABOUT</strong>
+        <span class="dash">—</span>
+        <span>Learn more about me</span>
+        <nav aria-label="Main navigation">
+            <ul>
+                <li><a href="CODE.HTML">Home</a></li>
+                <li><a href="about.html" aria-current="page">About</a></li>
+                <li><a href="project.html">Projects</a></li>
+                <li><a href="contact2.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <p class="eyebrow"> ABOUT ME</p>
+
+        <h1>Behind the code is a creative mind.</h1>
+
+        <section class="intro" aria-label="About Anjolaoluwa Adetule">
+            <p>I'm Anjolaoluwa Adetule, a Computer Science student at FUTA with an interest in frontend development and creative technology.</p>
+            <p>I enjoy learning, building digital products, solving problems and exploring new ways technology can make a difference.</p>
+        </section>
+
+        <section class="details" aria-label="More about me">
+            <h2>A little more about me</h2>
+            <div class="detail-grid">
+                <div class="detail">
+                    <span class="detail-label">Education</span>
+                    <span class="detail-value">Computer Science · FUTA</span>
+                </div>
+                <div class="detail">
+                    <span class="detail-label">Interest</span>
+                    <span class="detail-value">Technology &amp; Creativity</span>
+                </div>
+                <div class="detail">
+                    <span class="detail-label">Focus</span>
+                    <span class="detail-value">Frontend Development</span>
+                </div>
+                <div class="detail">
+                    <span class="detail-label">Goal</span>
+                    <span class="detail-value">Building useful products</span>
+                </div>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
